@@ -1,0 +1,28 @@
+# Compiled C++ binaries and executables
+*.out
+*.exe
+*.app
+a.out
+
+# Object files and libraries
+*.o
+*.obj
+*.lo
+*.la
+*.a
+*.so
+*.dylib
+
+# Build directories
+build/
+bin/
+Debug/
+Release/
+
+# Debug symbols
+*.dSYM/
+*.pdb
+
+# Editor / OS files
+.vscode/
+.DS_Store
