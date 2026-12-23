@@ -17,9 +17,9 @@ void to_fahrenheit(double input) {
 
 int main() {
     char unit;
-    std::system("clear");
 
     do {
+        std::system("clear");
         std::cout << "========== TEMPERATURE CONVERSION PROGRAM ==========\n";
 
         std::string input0 = "";
@@ -55,9 +55,13 @@ int main() {
                 break;
 
             default:
-                std::system("clear");
                 std::cout << "Invalid option\n";
-                continue;
+                break;
+        }
+
+        if (unit != 'q') {
+            std::cout << "\nPress Enter to continue...";
+            std::cin.get();
         }
     } while (unit != 'q');
 
