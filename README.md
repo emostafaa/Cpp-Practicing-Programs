@@ -9,6 +9,7 @@ A collection of standalone C++17 console practice programs covering user input, 
 
 | Program | Source | Description | Key Concepts |
 | --- | --- | --- | --- |
+| **Console Calculator** | [`src/console_calculator.cpp`](src/console_calculator.cpp) | Menu-driven calculator supporting `+`, `-`, `*`, `/`, and `^` with division-by-zero checking and a continue/quit loop. | Functions, `switch`, ternary operator, `<cmath>`, `<cctype>`, `do-while` loop |
 | **Grade Average Calculator** | [`src/grade_average_calculator.cpp`](src/grade_average_calculator.cpp) | Prompts for 5 subject scores, computes the average, and reports whether you passed (`>= 70`) or failed. | `std::vector`, `std::accumulate`, `do-while` loop, conditionals |
 | **Number Guessing Game** | [`src/number_guessing_game.cpp`](src/number_guessing_game.cpp) | Picks a random number from 1 to 10 and guides the player with `LOW` / `HIGH` hints while counting attempts. | `srand`/`rand`, `do-while` loop, state tracking |
 | **Rectangle Pattern Generator** | [`src/rectangle_pattern_generator.cpp`](src/rectangle_pattern_generator.cpp) | Takes row count, column count, and a character symbol, then renders a filled rectangle grid in the terminal. | Nested `for` loops, formatted output |
@@ -21,6 +22,7 @@ Cpp-Practicing-Programs/
 │   └── workflows/
 │       └── build.yml          # CI workflow to compile all programs on push/PR
 ├── src/
+│   ├── console_calculator.cpp
 │   ├── grade_average_calculator.cpp
 │   ├── number_guessing_game.cpp
 │   └── rectangle_pattern_generator.cpp
@@ -45,6 +47,7 @@ make
 Compiled binaries are placed in `bin/`:
 
 ```bash
+./bin/console_calculator
 ./bin/grade_average_calculator
 ./bin/number_guessing_game
 ./bin/rectangle_pattern_generator
