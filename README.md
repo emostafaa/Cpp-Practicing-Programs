@@ -14,7 +14,7 @@ A collection of standalone C++17 console practice programs covering user input, 
 | **Number Guessing Game** | [`src/number_guessing_game.cpp`](src/number_guessing_game.cpp) | Picks a random number from 1 to 10 and guides the player with `LOW` / `HIGH` hints while counting attempts. | `srand`/`rand`, `do-while` loop, state tracking |
 | **Rectangle Pattern Generator** | [`src/rectangle_pattern_generator.cpp`](src/rectangle_pattern_generator.cpp) | Takes row count, column count, and a character symbol, then renders a filled rectangle grid in the terminal. | Nested `for` loops, formatted output |
 | **Temperature Converter** | [`src/temperature_converter.cpp`](src/temperature_converter.cpp) | Menu-driven converter between °F and °C with a quit option. | Functions with `double` parameters, `switch`, ternary operator, `do-while` loop, `<cctype>` |
-| **Banking Simulator** | [`src/main.cpp`](src/main.cpp) | Menu-driven bank account system to show balance, withdraw, and deposit money with invalid-input and insufficient-funds checks. | Functions returning values, `switch`, `do-while` loop, input validation, `std::setprecision`/`std::fixed` |
+| **Banking Simulator** | [`src/banking_simulator.cpp`](src/banking_simulator.cpp) | Menu-driven bank account system to show balance, withdraw, and deposit money with invalid-input and insufficient-funds checks. | Functions returning values, `switch`, `do-while` loop, input validation, `std::setprecision`/`std::fixed` |
 
 ## Project Structure
 
@@ -24,9 +24,9 @@ Cpp-Practicing-Programs/
 │   └── workflows/
 │       └── build.yml          # CI workflow to compile all programs on push/PR
 ├── src/
+│   ├── banking_simulator.cpp
 │   ├── console_calculator.cpp
 │   ├── grade_average_calculator.cpp
-│   ├── main.cpp
 │   ├── number_guessing_game.cpp
 │   ├── rectangle_pattern_generator.cpp
 │   └── temperature_converter.cpp
@@ -53,7 +53,7 @@ Compiled binaries are placed in `bin/`:
 ```bash
 ./bin/console_calculator
 ./bin/grade_average_calculator
-./bin/main
+./bin/banking_simulator
 ./bin/number_guessing_game
 ./bin/rectangle_pattern_generator
 ./bin/temperature_converter
