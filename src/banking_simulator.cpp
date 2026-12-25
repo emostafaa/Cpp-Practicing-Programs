@@ -71,11 +71,12 @@ double withdraw(double balance){
 
     if (std::cin.fail()) {
     std::cin.clear();
+    std::cin.ignore(10000, '\n');
     std::cout << "Invalid amount\n";
     return 0;
     }
     if (withdrawn_money <= 0){
-        std::cout << "Invaild amount" << "\n";
+        std::cout << "Invalid amount" << "\n";
         return 0;
     }else if (withdrawn_money > balance){
         std::cout << "Insufficient funds" << "\n";
@@ -95,6 +96,7 @@ double deposit(){
 
     if (std::cin.fail()) {
     std::cin.clear();
+    std::cin.ignore(10000, '\n');
     std::cout << "Invalid amount\n";
     return 0;
     }
@@ -103,7 +105,7 @@ double deposit(){
         std::cout << "$" << deposited_money << " has been deposited to your account" << "\n";
         return deposited_money;
     }else{
-        std::cout << "Invaild amount" << "\n";
+        std::cout << "Invalid amount" << "\n";
         return 0;
     }
 }

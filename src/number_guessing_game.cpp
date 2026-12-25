@@ -16,6 +16,13 @@ int main(){
     do{
        std::cout << "Enter a guess between (1-10): " << "\n";
        std::cin >> guess;
+       if (std::cin.fail()) {
+           std::cin.clear();
+           std::cin.ignore(10000, '\n');
+           std::cout << "Invalid guess. Enter a number.\n";
+           tries--;
+           continue;
+       }
        tries++;
        
        if (guess < cpu_num){

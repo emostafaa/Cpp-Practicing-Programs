@@ -90,7 +90,7 @@ int main(){
              to_the_power_of(num1, num2);
              break;
             default:
-             std::cout << "invaild option" << "\n";
+             std::cout << "Invalid option" << "\n";
              continue;
 
         }
